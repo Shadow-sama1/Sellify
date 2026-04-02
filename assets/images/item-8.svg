@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" preserveAspectRatio="none">
+  <rect width="800" height="600" fill="#f7fee7" />
+  <path d="M180 430 L620 430 L660 250 L140 250 Z" fill="#4ade80" opacity="0.18" />
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#15803d" font-size="42" font-family="Inter, sans-serif">Furniture</text>
+</svg>

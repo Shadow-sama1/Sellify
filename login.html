@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Sellify.ng</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="login">
+  <header class="site-header minimal-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Sellify.ng</a>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="signup.html">Signup</a>
+        <a class="btn btn-primary" href="listing.html">Browse</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container auth-page">
+    <section class="panel form-panel">
+      <h2>Login to Sellify</h2>
+      <form id="login-form" class="form-grid">
+        <label>Email<input id="login-email" type="email" required placeholder="you@example.com" /></label>
+        <label>Password<input id="login-password" type="password" required placeholder="••••••••" /></label>
+        <button class="btn btn-primary" type="submit">Login</button>
+      </form>
+      <p class="small-text">New to Sellify? <a href="signup.html">Create an account</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer minimal-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html">Sellify.ng</a>
+      </div>
+      <div>
+        <a href="signup.html">Signup</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

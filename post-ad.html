@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post an Ad | Sellify.ng</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="post">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Sellify.ng</a>
+      <form id="global-search-form" class="search-bar" action="listing.html" method="get">
+        <input name="q" type="search" placeholder="Search ads" />
+        <select name="category" aria-label="Category filter">
+          <option value="">All categories</option>
+          <option value="Cars">Cars</option>
+          <option value="Phones">Phones</option>
+          <option value="Real Estate">Real Estate</option>
+          <option value="Jobs">Jobs</option>
+        </select>
+        <button type="submit">Search</button>
+      </form>
+      <div class="nav-actions">
+        <a class="btn btn-muted" href="login.html">Login</a>
+        <a class="btn btn-outline" href="signup.html">Signup</a>
+        <a class="btn btn-primary" href="dashboard.html">Dashboard</a>
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">🌙</button>
+        <button id="mobile-menu-toggle" class="icon-btn mobile-only" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav hidden">
+      <a href="listing.html">Browse Ads</a>
+      <a href="post-ad.html">Post Ad</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Signup</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container form-page">
+    <section class="panel form-panel">
+      <h2>Post your ad</h2>
+      <p>Share your item with buyers across Nigeria. You must be logged in to post.</p>
+      <form id="post-ad-form" class="form-grid">
+        <label>Title<input id="ad-title" type="text" required placeholder="Item title" /></label>
+        <label>Description<textarea id="ad-description" rows="5" required placeholder="Describe the item"></textarea></label>
+        <label>Price (NGN)<input id="ad-price" type="number" min="0" required placeholder="e.g. 1200000" /></label>
+        <label>Category<select id="ad-category" required>
+          <option value="Cars">Cars</option>
+          <option value="Phones">Phones</option>
+          <option value="Real Estate">Real Estate</option>
+          <option value="Jobs">Jobs</option>
+          <option value="Fashion">Fashion</option>
+          <option value="Home">Home</option>
+        </select></label>
+        <label>Location<input id="ad-location" type="text" required placeholder="City or state" /></label>
+        <label>Condition<select id="ad-condition" required>
+          <option value="Used">Used</option>
+          <option value="New">New</option>
+        </select></label>
+        <label>Image URL<input id="ad-image" type="url" placeholder="Image URL or leave blank" /></label>
+        <div class="image-preview-box">
+          <p>Image preview</p>
+          <img id="image-preview" src="assets/images/placeholder.svg" alt="Preview" />
+        </div>
+        <button class="btn btn-primary" type="submit">Submit ad</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html">Sellify.ng</a>
+        <p>Local classifieds for Nigeria with secure posting and fast discovery.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="listing.html">Browse</a>
+        <a href="dashboard.html">My Dashboard</a>
+        <a href="saved.html">Saved ads</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ads.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

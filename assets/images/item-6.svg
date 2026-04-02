@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" preserveAspectRatio="none">
+  <rect width="800" height="600" fill="#f1f5f9" />
+  <path d="M140 440 L660 440 L700 240 L100 240 Z" fill="#0ea5e9" opacity="0.18" />
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#0369a1" font-size="44" font-family="Inter, sans-serif">Apartment</text>
+</svg>
